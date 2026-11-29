@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Editor"
+  short_description: "Select footage, edit cuts and verify finished video"
+  default_prompt: "Use $video-editor to edit my footage with deliberate cuts, subtle zooms, captions and QA."

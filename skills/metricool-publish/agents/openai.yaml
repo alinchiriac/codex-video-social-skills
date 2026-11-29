@@ -1,0 +1,4 @@
+interface:
+  display_name: "Metricool Publish"
+  short_description: "Prepare social drafts and publish after explicit approval"
+  default_prompt: "Use $metricool-publish to prepare reviewable social drafts and guide my own Metricool setup before any approved publication."
